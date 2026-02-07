@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Sajith 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb, #f5576c);
+    background-size: 400% 400%;
+    animation: gradient 10s ease infinite;
+
+    font-family: 'Poppins', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+  }
+
+  @keyframes gradient {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+
+  .card {
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(14px);
+    border-radius: 25px;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 30px 22px;
+
+    text-align: center;
+    color: white;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  }
+
+  h1 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin-bottom: 8px;
+
+    background: linear-gradient(to right, #ffd86f, #fc6262);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  h2 {
+    font-size: clamp(14px, 3.5vw, 18px);
+    font-weight: 300;
+    margin-bottom: 20px;
+  }
+
+  .loader {
+    text-align: left;
+    font-family: monospace;
+
+    font-size: clamp(11px, 3vw, 14px);
+
+    margin-bottom: 18px;
+  }
+
+  .loader span {
+    color: #7CFFCB;
+  }
+
+  #msg {
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+
+    padding: 16px;
+
+    font-size: clamp(13px, 3.5vw, 15px);
+    line-height: 1.7;
+
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .play-btn {
+    margin-top: 15px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    background: #ffd86f;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  footer {
+    margin-top: 15px;
+    font-size: clamp(11px, 3vw, 13px);
+    opacity: 0.85;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+  <h1>🎂 Happy Birthday Sajith 💙</h1>
+  <h2>You are truly special ✨</h2>
+
+  <div class="loader">
+    > Loading Happiness... <span>✔</span><br>
+    > Loading Smiles... <span>✔</span><br>
+    > Installing Success... <span>✔</span><br>
+    > Activating Joy Mode... <span>✔</span>
+  </div>
+
+  <div id="msg">
+    Dear Sajith 💖,<br><br>
+
+    May your days be filled with laughter,  
+    your dreams turn into reality,  
+    and your heart always stay peaceful 😌✨<br><br>
+
+    You deserve all the happiness in the world 🌍💙  
+    Never stop being amazing 😎🌟
+  </div>
+
+  <!-- Play Button -->
+  <button class="play-btn" onclick="playMusic()">
+    ▶️ Play Music 🎵
+  </button>
+
+  <footer>
+    — With lots of love, from your sister 💕
+  </footer>
+
+</div>
+
+<script>
+function playMusic() {
+  const music = document.getElementById("bgMusic");
+  music.play();
+}
+</script>
+
+</body>
+</html>
